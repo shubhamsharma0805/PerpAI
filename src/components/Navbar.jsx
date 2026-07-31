@@ -10,7 +10,7 @@ const Navbar = () => {
           />
         </div>
         <div 
-        className="flex cursor-pointer items-center gap-5"
+        className="flex cursor-pointer items-center justify-center gap-5"
         >
           <p className="hover:text-blue-600 transition-all duration-300">Home</p>
           <p className="hover:text-blue-600 transition-all duration-300">About</p>

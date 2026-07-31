@@ -1,8 +1,15 @@
+import { useState } from "react"
 
 
 const Dashboard = () => {
+  const [user, setUser] = useState('');
+  
   return (
-    <div>Dashboard</div>
+    <div className="min-h-screen flex items-center justify-center">
+        <h1 className="text-5xl font-bold text-blue-600">
+          Welcome to Dashboard 🚀
+        </h1>
+    </div>
   )
 }
 

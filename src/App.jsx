@@ -2,6 +2,8 @@ import { Route,Routes } from "react-router-dom"
 import Landing from "./pages/Landing"
 import Dashboard from "./pages/Dashboard"
 import Profile from "./pages/Profile"
+import Login from "./pages/Login"
+import Signup from "./pages/Signup"
 
 
 const App = () => {
@@ -11,6 +13,8 @@ const App = () => {
         <Route path="/" element={<Landing />}/>
         <Route path="/dashboard" element={<Dashboard />}/>
         <Route path="/profile" element={<Profile />}/>
+        <Route path="/login" element={<Login />} />
+        <Route path="/signup" element={<Signup />} />
       </Routes>
     </div>
   )
