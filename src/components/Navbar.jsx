@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 
 const Navbar = () => {
   return (
@@ -17,7 +18,7 @@ const Navbar = () => {
           <p className="hover:text-blue-600 transition-all duration-300">Features</p>
         </div>
         <div className="flex items-center gap-4">
-          <button className="px-4 py-2 cursor-pointer hover:bg-amber-600 rounded-full hover:scale-105 transition-all duration-300">Login</button>
+          <Link to='/login' className="px-4 py-2 cursor-pointer hover:bg-amber-600 rounded-full hover:scale-105 transition-all duration-300">Login</Link>
           <button className="bg-indigo-600 px-4 py-2 rounded-full rounded-2xl text-white cursor-pointer hover:bg-blue-400 hover:scale-105  transition-all duration-300">Get Started</button>
         </div>
     </div>

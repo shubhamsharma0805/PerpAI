@@ -4,6 +4,7 @@ import Dashboard from "./pages/Dashboard"
 import Profile from "./pages/Profile"
 import Login from "./pages/Login"
 import Signup from "./pages/Signup"
+import Interview from "./pages/Interview"
 
 
 const App = () => {
@@ -15,6 +16,7 @@ const App = () => {
         <Route path="/profile" element={<Profile />}/>
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
+        <Route path="/interview" element={<Interview />} />
       </Routes>
     </div>
   )
